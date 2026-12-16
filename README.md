@@ -24,7 +24,7 @@
 - **Zero Telemetry & Strict Privacy:** No user tracking, mandatory cryptographic encryption support (LUKS), and robust anti-forensics design.
 - **Dual-Edition Installer:** 
   - *Private Edition:* A secure, hardened daily-driver OS without offensive tools.
-  - *Hacking Edition:* The complete security suite ready for local and network auditing.
+  - *Cybersecurity Edition:* The complete security suite ready for local and network auditing.
 - **MKG Paws AI Assistant:** A local, offline AI companion integrated into the system and terminal to assist with log parsing, command syntax, and security auditing. (Coming Soon!)
 - **GPU-Accelerated Workflow:** Featuring the **Ghostty** terminal, custom XFCE desktop environment, and the **Powerlevel10k** Zsh prompt styled in deep OLED black (`#0f0f0f`).
 - **Hardware Agnostic:** Optimized to run smoothly from a live USB stick or performant edge devices (including SMARC 2.1 / NPU architectures).
