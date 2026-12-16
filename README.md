@@ -43,7 +43,8 @@ MKG Core OS packages native tools directly from stable repositories, ensuring a 
 
 ## 🚀 Getting Started & Building from Source
 
-- The Beta ISO is available in the Releases Tab. The ISO is optimized for x86-64 Architecture
+- The Beta ISO is available in the Releases Tab. The ISO is optimized for x86-64 Architecture, You can burn the ISO on the USB Stick using any tool, We recommend Rufus
+- Link to Rufus: https://rufus.ie/en/
 
 ---
 
