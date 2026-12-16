@@ -48,7 +48,7 @@ MKG Core OS packages native tools directly from stable repositories, ensuring a 
 
 ---
 
-## Plans
+## 📆 Plans
 
 MKG Core OS is not fully completed, many of the Key Features you see above may still not be included in the final Operating System right now because this Operating System is now in Alpha. However we are still actively working on including such features in the 1.0 Release. Stay Tuned and feel free to suggest new features and bugs to us. And we will take care of them as soon as possible.
 
