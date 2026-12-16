@@ -54,5 +54,7 @@ MKG Core OS is not fully completed, many of the Key Features you see above may s
 
 Suggestions and Bugs can be submitted here: https://forms.gle/81cSvKvJYJFyoMzBA
 
+--- 
+
 ## 📜 License
 This project is open-source software licensed under the [GNU General Public License v3.0](LICENSE).
